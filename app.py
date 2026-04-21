@@ -1900,5 +1900,5 @@ def index():
 
 if __name__ == "__main__":
     print("Dashboard running at http://127.0.0.1:5000")
-    app.run(host='0.0.0.0', port=10000, debug=False, threaded=True)
+    app.run(host='0.0.0.0', port=10000)
 
